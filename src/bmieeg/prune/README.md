@@ -93,6 +93,7 @@ Keeps the channels of a list, in the order of the list and with its names (the r
 
 - `channels: list[str]`
 - `flat_microvolts: float = 1e-6`
+- `limit_microvolts: float = 83886.0`, `max_at_limit: float = 0.01`: an electrode that is at the limit of the recorder for more than this part of the recording is broken and is dropped.
 
 ### AnalogueFilterStep - `analogue_filter` (`TrialData → TrialData`)
 Applies a Butterworth filter emulating the analogue front end of the board. With `causal: true` it only looks at the past, like the real filter, and starts as if the signal had always been at its first value.

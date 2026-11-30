@@ -68,17 +68,20 @@ steps:
             5: "move"
             7: "return"
             9: "iti"
-          # The movement 7 (only the thumb) is only in a test recording with one trial
+          
           movement_groups:
             "openhand_slow_3sec": [1]
             "closetofist_allfingerstogether_slow_3sec": [2]
             "closetofist_allfingerstogether_3sec_maxforce": [3]
             "wrist_palmarflexion_normalforce_3sec": [4]
             "wrist_palmarflexion_maxforce_3sec": [5]
+            "close_onlythumb_3sec": [6]
+            "open_onlythumb_3sec": [7]
             "wrist_dorsiflexion_normalforce_3sec": [8]
             "wrist_dorsiflexion_maxforce_3sec": [9]
             "grasp_donut_3sec": [10]
             "grasp_cup_3sec": [11]
+            "grasping_pinching_pen_allfingers_3sec": [12]            
           special_triggers: *special_triggers
         3:
           phase_pos: 0
@@ -117,6 +120,9 @@ steps:
           "open_close": 14
           "wrist_rotation": 15
           "finger_tapping": 16
+          "close_onlythumb_3sec": 17
+          "open_onlythumb_3sec": 18
+          "grasping_pinching_pen_allfingers_3sec": 19
 
   # One trial is one repetition of one movement: from the prep signal to the end of a normal iti.
   # A recording with fewer than 12 trials is a test recording and is dropped.
