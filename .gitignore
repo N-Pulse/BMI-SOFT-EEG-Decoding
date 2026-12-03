@@ -24,3 +24,7 @@ venv/
 
 # Pictures drawn by scripts/ttv (they live on Notion, not in the repo)
 artifacts/ttv_split/*.png
+
+# Trained CNN checkpoints and diagnostic plots
+artifacts/cnn/
+scripts/CNN/results/
