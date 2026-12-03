@@ -1,0 +1,2 @@
+# Keep shell scripts with Unix LF line endings so SLURM sbatch runs cleanly from Windows checkouts.
+*.sh text eol=lf
